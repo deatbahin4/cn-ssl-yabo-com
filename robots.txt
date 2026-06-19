@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://deatbahin4.github.io/cn-ssl-yabo-com/sitemap.xml
